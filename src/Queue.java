@@ -1,5 +1,6 @@
 import java.util.Iterator;
 import java.util.NoSuchElementException;
+
 public class Queue<Item> implements Iterable<Item>{
     // a queue has isEmpty, enqueue, dequeue, and peek ops. There is also the view size op
     // it's empty if first is null
